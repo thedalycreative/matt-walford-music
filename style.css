@@ -1,9 +1,11 @@
 :root {
-    --main-bg: #fff;
-    --main-fg: #181818;
-    --accent: #222;
-    --secondary: #555;
-    --border: #eaeaea;
+    --main-bg: #181818;         /* Very dark grey (main background) */
+    --main-fg: #fff;            /* Main text: white */
+    --accent: #f5f5f5;          /* Slightly off-white for nav text */
+    --secondary: #b0b0b0;       /* Lighter grey for subtext */
+    --border: #333;             /* Border/darker lines */
+    --box-bg: #232323;          /* Boxes/sections */
+    --box-alt: #222;            /* Alternate background */
     --font-main: 'Montserrat', Arial, sans-serif;
 }
 
@@ -39,12 +41,13 @@ header {
     margin-right: 14px;
     border-radius: 50%;
     border: 1px solid var(--border);
-    background: #fff;
+    background: var(--main-bg);
 }
 .logo-text {
     font-size: 2rem;
     font-weight: 700;
     letter-spacing: 0.08em;
+    color: var(--main-fg);
 }
 
 nav ul {
@@ -63,7 +66,7 @@ nav a {
     align-items: center;
 }
 nav a:hover {
-    color: #777;
+    color: #d0d0d0;
 }
 nav i {
     margin-right: 0.5em;
@@ -75,7 +78,7 @@ nav i {
    HERO SECTION
 ====================== */
 .hero {
-    background: linear-gradient(120deg, #fff, #f2f2f2 80%);
+    background: linear-gradient(120deg, #232323 80%, #181818 100%);
     padding: 110px 16px 110px 16px;
     display: flex;
     align-items: center;
@@ -87,25 +90,28 @@ nav i {
     font-weight: 700;
     margin-bottom: 18px;
     letter-spacing: 0.04em;
+    color: #fff;
 }
 .hero-content p {
     font-size: 1.2rem;
     margin-bottom: 26px;
+    color: #e0e0e0;
 }
 .cta-btn {
-    background: var(--main-fg);
-    color: #fff;
+    background: #fff;
+    color: #181818;
     padding: 12px 38px;
     border: none;
     border-radius: 25px;
     font-size: 1rem;
     font-weight: 700;
     cursor: pointer;
-    box-shadow: 0 4px 18px 0 rgba(0,0,0,0.04);
-    transition: background 0.2s;
+    box-shadow: 0 4px 18px 0 rgba(0,0,0,0.09);
+    transition: background 0.2s, color 0.2s;
 }
 .cta-btn:hover {
-    background: #444;
+    background: #e0e0e0;
+    color: #181818;
 }
 
 /* ======================
@@ -117,11 +123,11 @@ nav i {
     align-items: center;
     gap: 32px;
     padding: 54px 8vw;
-    background: #fff;
+    background: var(--box-bg);
     border-bottom: 1px solid var(--border);
 }
 .service-section.alt {
-    background: #fafafa;
+    background: var(--box-alt);
 }
 .section-img {
     flex: 1 1 320px;
@@ -132,6 +138,8 @@ nav i {
     max-width: 480px;
     border-radius: 18px;
     border: 1px solid var(--border);
+    background: #111;
+    /* For placeholder images, use images with white/grey text for contrast */
 }
 .section-content {
     flex: 2 1 340px;
@@ -139,6 +147,7 @@ nav i {
 .section-content h2 {
     font-size: 2.2rem;
     margin-top: 0;
+    color: #fff;
 }
 .section-content ul {
     margin: 10px 0 0 0;
@@ -157,7 +166,7 @@ nav i {
     align-items: center;
     gap: 32px;
     padding: 54px 8vw;
-    background: #fff;
+    background: var(--box-bg);
     border-bottom: 1px solid var(--border);
 }
 .about-img {
@@ -167,6 +176,7 @@ nav i {
     object-fit: cover;
     border: 2px solid var(--border);
     margin-bottom: 8px;
+    background: #111;
 }
 
 /* ======================
@@ -174,7 +184,7 @@ nav i {
 ====================== */
 .testimonials-section {
     padding: 54px 8vw 30px 8vw;
-    background: #fafafa;
+    background: var(--box-alt);
     border-bottom: 1px solid var(--border);
     text-align: center;
 }
@@ -188,19 +198,20 @@ nav i {
 blockquote {
     font-size: 1.12rem;
     font-style: italic;
-    color: var(--secondary);
-    background: #fff;
+    color: #fff;
+    background: #181818;
     border-radius: 12px;
-    box-shadow: 0 2px 14px rgba(0,0,0,0.03);
+    box-shadow: 0 2px 14px rgba(0,0,0,0.13);
     padding: 18px 22px 12px 22px;
     max-width: 340px;
     margin: 0;
+    border: 1px solid var(--border);
 }
 blockquote cite {
     display: block;
     margin-top: 7px;
     font-size: 1rem;
-    color: var(--accent);
+    color: var(--secondary);
     font-style: normal;
 }
 
@@ -209,7 +220,7 @@ blockquote cite {
 ====================== */
 .contact-section {
     padding: 54px 8vw 30px 8vw;
-    background: #fff;
+    background: var(--box-bg);
     text-align: center;
 }
 
@@ -238,24 +249,25 @@ blockquote cite {
     font-size: 1.1em;
     display: flex;
     align-items: center;
+    color: #fff;
 }
 
 .contact-info i {
     margin-right: 12px;
-    color: #181818;
+    color: #fff;
     font-size: 1.18em;
     width: 22px;
     text-align: center;
 }
 
 .contact-info a {
-    color: #181818;
+    color: #fff;
     text-decoration: none;
     transition: color 0.18s;
     word-break: break-all;
 }
 .contact-info a:hover {
-    color: #888;
+    color: #b0b0b0;
 }
 
 /* Contact Form Styles */
@@ -278,18 +290,20 @@ blockquote cite {
     border-radius: 6px;
     border: 1px solid var(--border);
     font-size: 1rem;
-    background: #fafafa;
+    background: #222;
+    color: #fff;
 }
 textarea {
     padding: 12px;
     border-radius: 6px;
     border: 1px solid var(--border);
     font-size: 1rem;
-    background: #fafafa;
+    background: #222;
+    color: #fff;
 }
 button[type="submit"] {
-    background: var(--main-fg);
-    color: #fff;
+    background: #fff;
+    color: #181818;
     padding: 12px 0;
     border: none;
     border-radius: 25px;
@@ -297,14 +311,16 @@ button[type="submit"] {
     font-weight: 700;
     cursor: pointer;
     margin-top: 8px;
-    transition: background 0.2s;
+    transition: background 0.2s, color 0.2s;
 }
 button[type="submit"]:hover {
-    background: #444;
+    background: #e0e0e0;
+    color: #181818;
 }
 #formMessage {
     font-size: 1.1rem;
     margin-top: 10px;
+    color: #fff;
 }
 
 /* ======================
@@ -312,7 +328,7 @@ button[type="submit"]:hover {
 ====================== */
 footer {
     text-align: center;
-    background: #222;
+    background: #000;
     color: #fff;
     padding: 24px 0 16px 0;
     font-size: 1rem;
