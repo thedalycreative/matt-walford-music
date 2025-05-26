@@ -1,15 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- 
+    <!-- =====================
         HEAD SECTION
-        - Metadata
-        - Title
-        - Responsive viewport
-        - Google Fonts
-        - Font Awesome CDN for icons
-        - Stylesheet link
-    -->
+        - Metadata, SEO, Fonts, Icons, Styles
+    ===================== -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Matt Walford Music</title>
@@ -17,54 +12,60 @@
     <link rel="stylesheet" href="style.css">
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
-    <!-- Font Awesome for service icons -->
+    <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
-    <!-- 
+    <!-- =====================
         HEADER SECTION
-        - Logo container
-        - Main navigation with icons for services
-    -->
+        - Logo + Navigation with icons
+    ===================== -->
     <header>
         <div class="logo-container">
-            <img src="https://placehold.co/80x80/FFF/000?text=MWM" alt="Matt Walford Music Logo" class="logo-img">
+            <img src="/images/MWM-LOGO.png" alt="Matt Walford Music Logo" class="logo-img">
             <span class="logo-text">Matt Walford Music</span>
         </div>
-        <!-- Navigation Bar -->
         <nav>
             <ul>
                 <li>
                     <a href="#key-to-success">
-                        <i class="fa-solid fa-music"></i>
-                        Piano Lessons
+                        <i class="fa-solid fa-music"></i> Piano Lessons
                     </a>
                 </li>
                 <li>
                     <a href="#music-studio">
-                        <i class="fa-solid fa-microphone"></i>
-                        Voice Coaching
+                        <i class="fa-solid fa-microphone"></i> Voice Coaching
                     </a>
                 </li>
                 <li>
                     <a href="#music-room">
-                        <i class="fa-solid fa-music"></i>
-                        Singing Lessons
+                        <i class="fa-solid fa-headphones"></i> Singing Lessons
                     </a>
                 </li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#testimonials">Testimonials</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <a href="#about">
+                        <i class="fa-solid fa-user"></i> About
+                    </a>
+                </li>
+                <li>
+                    <a href="#testimonials">
+                        <i class="fa-solid fa-comment-dots"></i> Testimonials
+                    </a>
+                </li>
+                <li>
+                    <a href="#contact">
+                        <i class="fa-solid fa-envelope"></i> Contact
+                    </a>
+                </li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <!-- 
+        <!-- =====================
             HERO SECTION
-            - Big heading and SEO-optimised blurb
-            - CTA button
-        -->
+            - Hook, SEO, CTA
+        ===================== -->
         <section class="hero">
             <div class="hero-content">
                 <h1>Premium Piano Lessons, Voice Coaching & Singing Tuition in Perth</h1>
@@ -75,11 +76,9 @@
             </div>
         </section>
 
-        <!-- 
-            SERVICE SECTION 1: Piano Lessons
-            - With icon in nav
-            - Image and info side by side (responsive)
-        -->
+        <!-- =====================
+            SERVICES: Piano Lessons
+        ===================== -->
         <section id="key-to-success" class="service-section">
             <div class="section-img">
                 <img src="https://placehold.co/500x350/000/FFF?text=Piano+Lesson" alt="Piano Lessons">
@@ -98,9 +97,9 @@
             </div>
         </section>
 
-        <!-- 
-            SERVICE SECTION 2: Voice Coaching
-        -->
+        <!-- =====================
+            SERVICES: Voice Coaching
+        ===================== -->
         <section id="music-studio" class="service-section alt">
             <div class="section-img">
                 <img src="https://placehold.co/500x350/FFF/000?text=Voice+Coaching" alt="Voice Coaching">
@@ -119,9 +118,9 @@
             </div>
         </section>
 
-        <!-- 
-            SERVICE SECTION 3: Singing Lessons
-        -->
+        <!-- =====================
+            SERVICES: Singing Lessons
+        ===================== -->
         <section id="music-room" class="service-section">
             <div class="section-img">
                 <img src="https://placehold.co/500x350/000/FFF?text=Singing+Lessons" alt="Singing Lessons">
@@ -140,9 +139,9 @@
             </div>
         </section>
 
-        <!-- 
+        <!-- =====================
             ABOUT SECTION
-        -->
+        ===================== -->
         <section id="about" class="about-section">
             <img src="https://placehold.co/180x180/EEE/333?text=Matt+Walford" alt="Matt Walford" class="about-img">
             <div>
@@ -156,9 +155,9 @@
             </div>
         </section>
 
-        <!-- 
+        <!-- =====================
             TESTIMONIALS SECTION
-        -->
+        ===================== -->
         <section id="testimonials" class="testimonials-section">
             <h2>Testimonials</h2>
             <div class="testimonial-list">
@@ -177,45 +176,55 @@
             </div>
         </section>
 
-        <!-- 
+        <!-- =====================
             CONTACT SECTION
-            - Simple contact form (JS for demo submit)
-        -->
+        ===================== -->
         <section id="contact" class="contact-section">
             <h2>Contact</h2>
-            <form id="contactForm">
-                <div class="form-row">
-                    <input type="text" name="name" placeholder="Your Name" required>
-                    <input type="email" name="email" placeholder="Your Email" required>
+            <div class="contact-flex">
+                <!-- Contact Info Block -->
+                <div class="contact-info">
+                    <ul>
+                        <li><i class="fa-solid fa-phone"></i> <a href="tel:+61411697750">+61 411 697 750</a></li>
+                        <li><i class="fa-solid fa-globe"></i> <a href="https://www.mattwalfordmusic.com" target="_blank">mattwalfordmusic.com</a></li>
+                        <li><i class="fa-brands fa-instagram"></i> <a href="https://instagram.com/mattwalfordmusic" target="_blank">@mattwalfordmusic</a></li>
+                        <li><i class="fa-brands fa-tiktok"></i> <a href="https://tiktok.com/@mattwalfordmusic" target="_blank">@mattwalfordmusic</a></li>
+                        <li><i class="fa-brands fa-facebook"></i> <a href="https://facebook.com/mattwalfordmusic" target="_blank">facebook.com/mattwalfordmusic</a></li>
+                        <li><i class="fa-solid fa-envelope"></i> <a href="mailto:contact@mattwalfordmusic.com">contact@mattwalfordmusic.com</a></li>
+                    </ul>
                 </div>
-                <div class="form-row">
-                    <input type="text" name="phone" placeholder="Your Phone">
-                    <select name="service" required>
-                        <option value="">Select Service</option>
-                        <option value="lessons">Piano Lessons</option>
-                        <option value="voice">Voice Coaching</option>
-                        <option value="singing">Singing Lessons</option>
-                        <option value="other">Other</option>
-                    </select>
-                </div>
-                <textarea name="message" rows="4" placeholder="Your Message"></textarea>
-                <button type="submit">Send Message</button>
-            </form>
+                <!-- Contact Form Block -->
+                <form id="contactForm">
+                    <div class="form-row">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="text" name="phone" placeholder="Your Phone">
+                        <select name="service" required>
+                            <option value="">Select Service</option>
+                            <option value="lessons">Piano Lessons</option>
+                            <option value="voice">Voice Coaching</option>
+                            <option value="singing">Singing Lessons</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <textarea name="message" rows="4" placeholder="Your Message"></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
             <div id="formMessage"></div>
         </section>
     </main>
 
-    <!-- 
+    <!-- =====================
         FOOTER SECTION
-    -->
+    ===================== -->
     <footer>
         <div>&copy; 2025 Matt Walford Music. All rights reserved.</div>
     </footer>
 
-    <!-- 
-        MAIN JAVASCRIPT FILE
-        - Handles contact form submission (demo only)
-    -->
+    <!-- Main JS -->
     <script src="main.js"></script>
 </body>
 </html>

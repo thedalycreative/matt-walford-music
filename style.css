@@ -16,6 +16,9 @@ html, body {
     font-family: var(--font-main);
 }
 
+/* ======================
+   HEADER, LOGO, NAVBAR
+====================== */
 header {
     display: flex;
     flex-direction: column;
@@ -56,15 +59,24 @@ nav a {
     color: var(--accent);
     font-weight: 500;
     transition: color 0.2s;
+    display: flex;
+    align-items: center;
 }
 nav a:hover {
     color: #777;
 }
+nav i {
+    margin-right: 0.5em;
+    font-size: 1.13em;
+    vertical-align: middle;
+}
 
-/* HERO */
+/* ======================
+   HERO SECTION
+====================== */
 .hero {
     background: linear-gradient(120deg, #fff, #f2f2f2 80%);
-    padding: 70px 16px 70px 16px;
+    padding: 110px 16px 110px 16px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -96,7 +108,9 @@ nav a:hover {
     background: #444;
 }
 
-/* Service Sections */
+/* ======================
+   SERVICE SECTIONS
+====================== */
 .service-section {
     display: flex;
     flex-wrap: wrap;
@@ -135,7 +149,9 @@ nav a:hover {
     margin-bottom: 7px;
 }
 
-/* About */
+/* ======================
+   ABOUT SECTION
+====================== */
 .about-section {
     display: flex;
     align-items: center;
@@ -153,7 +169,9 @@ nav a:hover {
     margin-bottom: 8px;
 }
 
-/* Testimonials */
+/* ======================
+   TESTIMONIALS
+====================== */
 .testimonials-section {
     padding: 54px 8vw 30px 8vw;
     background: #fafafa;
@@ -186,18 +204,68 @@ blockquote cite {
     font-style: normal;
 }
 
-/* Contact */
+/* ======================
+   CONTACT SECTION
+====================== */
 .contact-section {
     padding: 54px 8vw 30px 8vw;
     background: #fff;
     text-align: center;
 }
+
+.contact-flex {
+    display: flex;
+    gap: 38px;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.contact-info {
+    flex: 1 1 220px;
+    text-align: left;
+    margin-bottom: 32px;
+}
+
+.contact-info ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.contact-info li {
+    margin-bottom: 16px;
+    font-size: 1.1em;
+    display: flex;
+    align-items: center;
+}
+
+.contact-info i {
+    margin-right: 12px;
+    color: #181818;
+    font-size: 1.18em;
+    width: 22px;
+    text-align: center;
+}
+
+.contact-info a {
+    color: #181818;
+    text-decoration: none;
+    transition: color 0.18s;
+    word-break: break-all;
+}
+.contact-info a:hover {
+    color: #888;
+}
+
+/* Contact Form Styles */
 .contact-section form {
     max-width: 520px;
     margin: 0 auto 18px auto;
     display: flex;
     flex-direction: column;
     gap: 15px;
+    flex: 1 1 320px;
 }
 .form-row {
     display: flex;
@@ -239,6 +307,9 @@ button[type="submit"]:hover {
     margin-top: 10px;
 }
 
+/* ======================
+   FOOTER
+====================== */
 footer {
     text-align: center;
     background: #222;
@@ -248,7 +319,53 @@ footer {
     margin-top: 24px;
 }
 
-/* Responsive Design */
+/* ======================
+   RESPONSIVE DESIGN
+====================== */
 @media (max-width: 900px) {
     .service-section, .about-section {
-        flex-dire
+        flex-direction: column;
+        padding: 40px 4vw;
+        gap: 22px;
+    }
+    .testimonials-section,
+    .contact-section {
+        padding: 40px 4vw 24px 4vw;
+    }
+    .contact-flex {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .contact-info {
+        text-align: center;
+    }
+}
+@media (max-width: 650px) {
+    .logo-text {
+        font-size: 1.18rem;
+    }
+    .hero-content h1 {
+        font-size: 1.45rem;
+    }
+    .section-content h2 {
+        font-size: 1.2rem;
+    }
+    .about-img {
+        width: 110px;
+        height: 110px;
+    }
+    blockquote {
+        font-size: 0.97rem;
+        padding: 14px 10px 9px 10px;
+    }
+}
+@media (max-width: 530px) {
+    nav ul {
+        flex-direction: column;
+        gap: 0.45em;
+    }
+    .logo-container {
+        flex-direction: column;
+        gap: 7px;
+    }
+}
